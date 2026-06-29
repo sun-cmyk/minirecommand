@@ -1,0 +1,29 @@
+# runtime/data artifacts
+data/
+outputs/
+logs/
+__pycache__/
+*.py[cod]
+*.log
+*.pid
+*.stage
+
+# local model/cache artifacts
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.index
+*.arrow
+*.parquet
+
+# local backups generated during experiments
+*.bak_before_*
+*.bak
+
+# notebooks/checkpoints/editor noise
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+.idea/
